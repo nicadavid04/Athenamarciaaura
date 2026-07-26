@@ -18,7 +18,7 @@ and brighten your skin every day.
 <b>Available now on Amazon.</b>
 </p>
 
-<a href="https://www.amazon.com" class="btn" target="_blank">
+<a href="https://www.amazon.com/dp/B0F9914CMF" class="btn" target="_blank">
 Shop on Amazon
 </a>
 
