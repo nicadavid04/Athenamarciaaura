@@ -1,0 +1,164 @@
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h4 style="color:#c79a59;letter-spacing:3px;margin-bottom:10px;">
+✨ NOW AVAILABLE ON AMAZON
+</h4>
+
+<h1>Reveal Your Natural Glow</h1>
+
+<p>
+Introducing the new Athena Marcia Aura Premium Soap Collection.
+Handcrafted with skin-loving ingredients to help cleanse, nourish,
+and brighten your skin every day.
+
+<b>Available now on Amazon.</b>
+</p>
+
+<a href="https://www.amazon.com" class="btn" target="_blank">
+Shop on Amazon
+</a>
+
+</div>
+
+<img src="images/kojic-papaya-hero.jpg" alt="Kojic Papaya Soap">
+
+</section>
+
+
+
+<!-- PRODUCTS -->
+
+<section id="products">
+
+<h2 class="title">
+Our Premium Soap Collection
+</h2>
+
+<p style="text-align:center;margin-top:-30px;margin-bottom:50px;color:#777;font-size:18px;">
+Each package contains <strong>3 Premium Soap Bars</strong> beautifully packed in a gift box.
+</p>
+
+<div class="products">
+
+
+<!-- HERO PRODUCT -->
+
+<div class="card" style="border:3px solid #c79a59;position:relative;">
+
+<div style="
+position:absolute;
+top:-12px;
+left:50%;
+transform:translateX(-50%);
+background:#c79a59;
+color:white;
+padding:6px 18px;
+border-radius:20px;
+font-size:14px;
+font-weight:bold;">
+⭐ BEST SELLER
+</div>
+
+<img src="images/kojic-papaya.jpg">
+
+<h3>Kojic Papaya Soap</h3>
+
+<p>
+Our signature brightening soap formulated with Kojic and Papaya extracts
+to promote a radiant and healthy-looking complexion.
+</p>
+
+<div class="price">
+$13.99
+</div>
+
+<p><strong>Pack of 3 Soaps with Premium Box</strong></p>
+
+<a href="https://www.amazon.com" class="btn" target="_blank">
+Buy on Amazon
+</a>
+
+</div>
+
+
+
+<div class="card">
+
+<img src="images/aloe-vera.jpg">
+
+<h3>Aloe Vera Soap</h3>
+
+<p>
+Infused with Aloe Vera to gently cleanse while keeping skin soft,
+hydrated, and refreshed.
+</p>
+
+<div class="price">
+$13.99
+</div>
+
+<p><strong>Pack of 3 Soaps with Premium Box</strong></p>
+
+<a href="https://www.amazon.com" class="btn" target="_blank">
+Buy on Amazon
+</a>
+
+</div>
+
+
+
+<div class="card">
+
+<img src="images/honey.jpg">
+
+<h3>Honey Soap</h3>
+
+<p>
+Made with Honey to help moisturize dry skin and leave it feeling smooth
+and nourished.
+</p>
+
+<div class="price">
+$13.99
+</div>
+
+<p><strong>Pack of 3 Soaps with Premium Box</strong></p>
+
+<a href="https://www.amazon.com" class="btn" target="_blank">
+Buy on Amazon
+</a>
+
+</div>
+
+
+
+<div class="card">
+
+<img src="images/ginger.jpg">
+
+<h3>Ginger Soap</h3>
+
+<p>
+Enriched with Ginger extract to deeply cleanse and refresh your skin for
+an invigorating bathing experience.
+</p>
+
+<div class="price">
+$13.99
+</div>
+
+<p><strong>Pack of 3 Soaps with Premium Box</strong></p>
+
+<a href="https://www.amazon.com" class="btn" target="_blank">
+Buy on Amazon
+</a>
+
+</div>
+
+</div>
+
+</section>
